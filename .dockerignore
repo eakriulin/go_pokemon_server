@@ -1,0 +1,23 @@
+# Git files
+.git
+.gitignore
+
+# Docker files
+Dockerfile
+Dockerfile.test
+.dockerignore
+
+# Documentation
+README.md
+*.md
+
+# IDE files
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

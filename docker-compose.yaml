@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  server:
+    container_name: go-pokemon-server
+    image: go-pokemon-server
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+  
+  test:
+    container_name: go-pokemon-test
+    image: go-pokemon-test
+    build:
+      context: .
+      dockerfile: Dockerfile.test
